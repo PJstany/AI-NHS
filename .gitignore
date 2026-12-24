@@ -14,3 +14,55 @@ venv/
 
 # Generated outputs (reproducible)
 outputs_realistic/
+
+# case documents and databases, anywhere in the project: never upload
+*.pdf
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+*.dotm
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# photos and scans
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.tif
+*.tiff
+*.gif
+*.bmp
+*.webp
+
+# spreadsheets
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+*.tsv
+*.ods
+*.numbers
+
+# saved emails, notes, other documents and zipped folders
+*.eml
+*.emlx
+*.msg
+*.txt
+*.rtf
+*.rtfd
+*.odt
+*.pages
+*.zip
+
+# the project needs these lists to install
+!/requirements.txt
+!/requirements-lock.txt
